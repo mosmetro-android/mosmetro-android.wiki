@@ -12,6 +12,8 @@
 
 # Список поддерживаемых сетей
 
+:white_check_mark: Поддерживается; :large_blue_circle: Тестируется; :no_entry: Не поддерживается.
+
 | Название сети | Провайдер | Где применяется | ? | Ветка |
 | --- | --- | --- | --- | --- |
 | MosMetro_Free | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: | master |
@@ -19,5 +21,3 @@
 | MosMetro_Free | [NetByNet](http://www.netbynet.ru) | МЦК | :white_check_mark: | master |
 | MosGorTrans_Free | [NetByNet](http://www.netbynet.ru) | Автобусы | :large_blue_circle: | experimental |
 | MosGorTrans_Free | [Enforta](http://www.enforta.ru/) | Остановки | :no_entry: |   |
-
-:white_check_mark: Поддерживается; :large_blue_circle: Тестируется; :no_entry: Не поддерживается.
