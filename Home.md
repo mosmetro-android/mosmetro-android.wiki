@@ -11,12 +11,11 @@
 
 # Список поддерживаемых сетей
 
-| Название сети | Провайдер | Где применяется | ? | Ветка | Алгоритм |
-| --- | --- | --- | --- | --- | --- |
-| MosMetro_Free | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: | master | [MosMetro](https://github.com/TheDrHax/mosmetro-android/blob/master/src/pw/thedrhax/mosmetro/authenticator/networks/MosMetro.java) |
-| AURA | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: | master | [MosMetro](https://github.com/TheDrHax/mosmetro-android/blob/master/src/pw/thedrhax/mosmetro/authenticator/networks/MosMetro.java) | 
-| MosMetro_Free | [NetByNet](http://www.netbynet.ru) | МЦК | :white_check_mark: | master | [MosMetro](https://github.com/TheDrHax/mosmetro-android/blob/master/src/pw/thedrhax/mosmetro/authenticator/networks/MosMetro.java) |
-| MosGorTrans_Free | [NetByNet](http://www.netbynet.ru) | Автобусы | :large_blue_circle: | experimental | [MosGorTrans](https://github.com/TheDrHax/mosmetro-android/blob/experimental/src/pw/thedrhax/mosmetro/authenticator/networks/MosGorTrans.java) |
-| MosGorTrans_Free | [Enforta](http://www.enforta.ru/) | Остановки | :no_entry: |   |   |
+| Название сети | Провайдер | Где применяется | ? | Ветка |
+| --- | --- | --- | --- | --- |
+| MosMetro_Free | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: | master |
+| AURA | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: | master |
+| MosMetro_Free | [NetByNet](http://www.netbynet.ru) | МЦК | :white_check_mark: | master |
+| MosGorTrans_Free | [NetByNet](http://www.netbynet.ru) | Автобусы | :large_blue_circle: | experimental | MosGorTrans_Free | [Enforta](http://www.enforta.ru/) | Остановки | :no_entry: |   |
 
 :white_check_mark: Поддерживается; :large_blue_circle: Тестируется; :no_entry: Не поддерживается.
