@@ -14,6 +14,8 @@
 
 :white_check_mark: Поддерживается; :large_blue_circle: Тестируется; :no_entry: Не поддерживается.
 
+Ветки: m — master; e ­— experimental.
+
 | Название сети | Провайдер | Где применяется | ? | Алгоритм |
 | --- | --- | --- | --- | --- | --- |
 | MosMetro_Free | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: m | MosMetro v2 |
