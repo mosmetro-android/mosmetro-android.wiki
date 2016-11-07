@@ -14,10 +14,10 @@
 
 :white_check_mark: Поддерживается; :large_blue_circle: Тестируется; :no_entry: Не поддерживается.
 
-| Название сети | Провайдер | Где применяется | ? | Ветка | Алгоритм |
+| Название сети | Провайдер | Где применяется | ? | Алгоритм |
 | --- | --- | --- | --- | --- | --- |
-| MosMetro_Free | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: | master | MosMetro v2 |
-| AURA | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: | master | MosMetro v2 |
-| MosMetro_Free | [NetByNet](http://www.netbynet.ru) | МЦК | :white_check_mark: | master | MosMetro v1 |
-| MosGorTrans_Free | [NetByNet](http://www.netbynet.ru) | Автобусы | :large_blue_circle: | experimental | MosMetro v1 |
-| MosGorTrans_Free | [Enforta](http://www.enforta.ru/) | Остановки | :no_entry: |   |   |
+| MosMetro_Free | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: m | MosMetro v2 |
+| AURA | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: m | MosMetro v2 |
+| MosMetro_Free | [NetByNet](http://www.netbynet.ru) | МЦК | :white_check_mark: m | MosMetro v1 |
+| MosGorTrans_Free | [NetByNet](http://www.netbynet.ru) | Автобусы | :large_blue_circle: e | MosMetro v1 |
+| MosGorTrans_Free | [Enforta](http://www.enforta.ru/) | Остановки | :no_entry: |   |
