@@ -21,5 +21,5 @@
 | MosMetro_Free | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: m | MosMetro v2 |
 | AURA | [МаксимаТелеком](http://maximatelecom.ru/ru#/) | Метро | :white_check_mark: m | MosMetro v2 |
 | MosMetro_Free | [NetByNet](http://www.netbynet.ru) | МЦК | :white_check_mark: m | MosMetro v1 |
-| MosGorTrans_Free | [NetByNet](http://www.netbynet.ru) | Автобусы | :white_check_mark: e | MosMetro v1 |
+| MosGorTrans_Free | [NetByNet](http://www.netbynet.ru) | Автобусы | :white_check_mark: m | MosMetro v1 |
 | MosGorTrans_Free | [Enforta](http://www.enforta.ru/) | Остановки | :no_entry: |   |
