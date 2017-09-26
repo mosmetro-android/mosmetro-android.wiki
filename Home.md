@@ -2,10 +2,6 @@
 
 # Содержание
 
-* [Список поддерживаемых сетей](#Список-поддерживаемых-сетей)
-
-Другие страницы:
-
 * [Отключение Captive Portal](https://github.com/TheDrHax/mosmetro-android/wiki/Отключение-Captive-Portal)
 * [Проблемы с Xiaomi и MiUI](https://github.com/TheDrHax/mosmetro-android/wiki/Проблемы-с-Xiaomi-и-MiUI)
 * [Создание дампа подключения](https://github.com/TheDrHax/mosmetro-android/wiki/Создание-дампа-подключения)
