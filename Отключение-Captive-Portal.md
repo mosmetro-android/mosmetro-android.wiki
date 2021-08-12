@@ -8,8 +8,8 @@
 
 * Откройте любой [*терминал*](https://play.google.com/store/apps/details?id=jackpal.androidterm)
 * Введите следующую команду:
-   * Android <= 7.1.1: `su -c "settings put global captive_portal_detection_enabled 0"`
-   * Android >= 7.1.2: `su -c "settings put global captive_portal_mode 0"`
+   * Android < 7.1.1: `su -c "settings put global captive_portal_detection_enabled 0"`
+   * Android >= 7.1.1: `su -c "settings put global captive_portal_mode 0"`
 * Перезагрузите устройство
 
 Если же у вас нет прав root, вы можете исправить проблему с автоматически отключающимся Wi-Fi, включив в настройках приложения *Wi-Fi в метро* настройку *Переподключение к Wi-Fi*. Тогда приложение будет само моментально подключать Wi-Fi обратно. К сожалению, остальные проблемы останутся, но это уже лучше, чем было.
