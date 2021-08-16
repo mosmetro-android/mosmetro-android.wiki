@@ -49,32 +49,30 @@ Xiaomi / MIUI:
 
 # 2. Подготовка компьютера
 
-TODO
+1. Скачайте [captive_fix.zip](https://mega.nz/file/rc9gRZDZ#CXi4AfQrhEapLdLrRrHDDe0XrFJjCbI1x6SaFIBCB2w);
+2. Распакуйте архив в любое место;
 
 # 3. Активация исправления
 
-TODO
+1. Запустите файл `captive_fix.bat` (Windows, двойным кликом) или `captive_fix.sh` (Linux, macOS - через терминал);
+2. Подключите устройство к компьютеру;
+3. Выдайте разрешение на отладку, нажав "ОК" в диалоге "Разрешить отладку USB?";
+
+![](https://support.kaspersky.ru/images/common_15105_0314-498293.png)
+
+4. В консоли должен появиться приблизительно следующий текст:
+
+```
+Android Captive Portal Fix v1.0
+* daemon started successfully
+Waiting for device...
+Waiting for authorization...
+Applying the fix...
+Done!
+```
 
 # 4. Проверка
 
-TODO
+Чтобы проверить, что скрипт действительно сработал, откройте приложение "Wi-Fi в метро", затем "Настройки подключения". Если всё прошло успешно, то рядом с пунктом "Исправить системную проверку" должна стоять галочка.
 
-----
-
-Инструкция ещё находится в процессе написания. Если вы умеете пользоваться ADB, то вот краткое описание метода:
-
-Чтобы применить исправление, запустите `adb shell` и введите там следующие команды:
-
-```
-settings put global captive_portal_server google.com
-settings put global captive_portal_http_url http://google.com/generate_204
-settings put global captive_portal_https_url https://google.com/generate_204
-```
-
-Отменить изменения можно так:
-
-```
-settings delete global captive_portal_server
-settings delete global captive_portal_http_url
-settings delete global captive_portal_https_url
-```
+![Screenshot_20210816-190445](https://user-images.githubusercontent.com/6968908/129594195-e39b853a-c7cc-4d8c-9b74-4a821f114704.png)
