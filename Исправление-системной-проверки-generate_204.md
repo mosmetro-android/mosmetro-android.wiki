@@ -51,10 +51,11 @@ Xiaomi / MIUI:
 
 1. Скачайте [captive_fix.zip](https://mega.nz/file/rc9gRZDZ#CXi4AfQrhEapLdLrRrHDDe0XrFJjCbI1x6SaFIBCB2w);
 2. Распакуйте архив в любое место;
+3. [Linux/macOS] Скачайте или установите `Android SDK Platform Tools` подходящим для вашей ОС способом (команда `adb` должна быть в PATH);
 
 # 3. Активация исправления
 
-1. Запустите файл `captive_fix.bat` (Windows, двойным кликом) или `captive_fix.sh` (Linux, macOS - через терминал);
+1. Запустите файл `captive_fix.bat` (Windows, двойным кликом) или `captive_fix.sh` (Linux/macOS, через терминал);
 2. Подключите устройство к компьютеру;
 3. Выдайте разрешение на отладку, нажав "ОК" в диалоге "Разрешить отладку USB?";
 
